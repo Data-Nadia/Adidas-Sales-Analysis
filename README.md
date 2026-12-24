@@ -53,4 +53,6 @@ Developed an interactive Power BI dashboard to analyze Adidas retail sales and p
 - Business Intelligence
 
 ## 📷 Dashboard Preview
-![image alt].(https://github.com/Data-Nadia/Adidas-Sales-Analysis/blob/d2c6e6e658c4148101ca4bd6181168f3c7f7e1dd/Screenshot%202026-12-24%20165044.png)
+## 📷 Dashboard Preview
+
+![Adidas Sales Dashboard](Screenshot%202026-12-24%20165044.png)
