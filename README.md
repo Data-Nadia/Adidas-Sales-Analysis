@@ -15,7 +15,7 @@ Developed an interactive Power BI dashboard to analyze Adidas retail sales and p
 - 
 ## 📂 Dataset
 
-- Source: [Amazon Product Reviews Dataset — Kaggle](https://www.kaggle.com/datasets/promptcloud/amazon-product-reviews-dataset)
+- Source: https://www.kaggle.com/datasets/vishwas199728/adidas-sales-data
 
 ## 📊 Dashboard Features
 
