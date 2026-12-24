@@ -12,6 +12,10 @@ Developed an interactive Power BI dashboard to analyze Adidas retail sales and p
 - Evaluate sales channel performance.
 - Track monthly sales trends and growth opportunities.
 - Support data-driven business decisions.
+- 
+## 📂 Dataset
+
+- Source: [Amazon Product Reviews Dataset — Kaggle](https://www.kaggle.com/datasets/promptcloud/amazon-product-reviews-dataset)
 
 ## 📊 Dashboard Features
 
