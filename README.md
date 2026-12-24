@@ -4,9 +4,6 @@
 
 Developed an interactive Power BI dashboard to analyze Adidas retail sales and profitability across the United States. The project transforms sales data into actionable business insights by evaluating revenue trends, product performance, regional profitability, and sales channel effectiveness.
 
-## 📷 Dashboard Preview
-
-*Insert dashboard screenshot here.*
 
 ## 🎯 Business Objectives
 
@@ -50,3 +47,6 @@ Developed an interactive Power BI dashboard to analyze Adidas retail sales and p
 - Geospatial Data Visualization
 - Data Visualization & Storytelling
 - Business Intelligence
+
+## 📷 Dashboard Preview
+
