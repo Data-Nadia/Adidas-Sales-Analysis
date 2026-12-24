@@ -49,9 +49,9 @@ Developed an interactive Power BI dashboard to analyze Adidas retail sales and p
 - Time Intelligence & MoM Analysis
 - Interactive Dashboard Design
 - Geospatial Data Visualization
-- Data Visualization & Storytelling
+- Data Visualization & Storytelling  
 - Business Intelligence
 
 ## 📷 Dashboard Preview
-https://github.com/Data-Nadia/Adidas-Sales-Analysis/blob/dca37a927ce4677d94d4f738213caecd7024f2d0/Adidas%20Sales%20Dashaboard.PNG
-
+!image alt (https://github.com/Data-Nadia/Adidas-Sales-Analysis/blob/dca37a927ce4677d94d4f738213caecd7024f2d0/Adidas%20Sales%20Dashaboard.PNG)
+!image alt(https://github.com/Data-Nadia/Adidas-Sales-Analysis/blob/a55489d9b739195a7c388f620b211075e6d47928/adidas%20starschema.PNG)
